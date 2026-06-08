@@ -1,0 +1,12 @@
+{
+  "name": "cors-proxy",
+  "version": "1.0.0",
+  "description": "CORS Anywhere proxy for WINGO API",
+  "main": "api/proxy.js",
+  "scripts": {
+    "start": "node api/proxy.js"
+  },
+  "dependencies": {
+    "cors-anywhere": "^0.4.4"
+  }
+}
